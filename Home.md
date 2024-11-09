@@ -1,5 +1,5 @@
-Welcome to the AllInOne wiki!
+Welcome to the All in One wiki!
 
-Framewrok
+Framework
 
 Sample
